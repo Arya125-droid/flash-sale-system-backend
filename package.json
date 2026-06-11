@@ -1,0 +1,17 @@
+{
+  "name": "flash-sale-system",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "catalog-service",
+    "inventory-service",
+    "order-service",
+    "shared-lib"
+  ],
+  "scripts": {
+    "start:inventory": "npm run start --workspace=inventory-service",
+    "start:order": "npm run start --workspace=order-service",
+    "start:catalog": "npm run start --workspace=catalog-service",
+    "start:all": "npx concurrently \"npm:start:*\""
+  }
+}
