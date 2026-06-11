@@ -1,8 +1,6 @@
-# ⚡ High-Concurrency Flash Sale Architecture
+# High-Concurrency Flash Sale Architecture
 
 An event-driven, distributed microservices platform built to handle massive, highly concurrent traffic spikes (the "Thundering Herd" problem) without compromising database integrity or user experience. 
-
-Authored by **Anshuman Arya**.
 
 ## Architecture Overview
 
